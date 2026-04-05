@@ -29,9 +29,22 @@
 		6BAC231F2F8291A3006A7038 /* Teen sau 15UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Teen sau 15UITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		6BAC23552F82B39A006A7038 /* Exceptions for "Teen sau 15" folder in "Teen sau 15" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Untitled.swift,
+			);
+			target = 6BAC23072F8291A1006A7038 /* Teen sau 15 */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		6BAC230A2F8291A1006A7038 /* Teen sau 15 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6BAC23552F82B39A006A7038 /* Exceptions for "Teen sau 15" folder in "Teen sau 15" target */,
+			);
 			path = "Teen sau 15";
 			sourceTree = "<group>";
 		};
