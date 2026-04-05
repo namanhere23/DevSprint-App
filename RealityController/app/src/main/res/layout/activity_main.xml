@@ -1,0 +1,124 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#121212"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- CONTROLLER AREA -->
+        <FrameLayout
+            android:layout_width="300dp"
+            android:layout_height="200dp"
+            android:layout_marginBottom="20dp">
+
+            <!-- Controller Image -->
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/controller" />
+
+            <!-- Overlay Buttons -->
+
+            <!-- Humor -->
+            <Button
+                android:id="@+id/btnHumor"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:text="😂"
+                android:layout_marginStart="200dp"
+                android:layout_marginTop="120dp"/>
+
+            <!-- Wisdom -->
+            <Button
+                android:id="@+id/btnWisdom"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:text="🧠"
+                android:layout_marginStart="140dp"
+                android:layout_marginTop="120dp"/>
+
+            <!-- Toxic -->
+            <Button
+                android:id="@+id/btnToxic"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:text="😈"
+                android:layout_marginStart="240dp"
+                android:layout_marginTop="80dp"/>
+
+            <!-- Life -->
+            <Button
+                android:id="@+id/btnLife"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:text="🐶"
+                android:layout_marginStart="200dp"
+                android:layout_marginTop="160dp"/>
+
+            <!-- Fate -->
+            <Button
+                android:id="@+id/btnFate"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:text="🎲"
+                android:layout_marginStart="200dp"
+                android:layout_marginTop="40dp"/>
+
+            <!-- Break -->
+            <Button
+                android:id="@+id/btnBreak"
+                android:layout_width="100dp"
+                android:layout_height="50dp"
+                android:text="🔥"
+                android:layout_gravity="center"/>
+
+        </FrameLayout>
+
+        <!-- OUTPUT SECTION -->
+
+        <TextView
+            android:id="@+id/tvAdvice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:text="Advice will appear here"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/tvJoke"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:text="Joke will appear here"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/tvInsult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FF5555"
+            android:text="Insult will appear here"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/tvFate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#00FFAA"
+            android:text="Fate will appear here"
+            android:padding="8dp"/>
+
+        <ImageView
+            android:id="@+id/imgDog"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
