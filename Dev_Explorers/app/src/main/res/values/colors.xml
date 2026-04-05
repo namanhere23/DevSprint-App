@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#6366F1</color>
+    <color name="secondary">#8B5CF6</color>
+    <color name="bg_beige">#FDF6EC</color>
+    <color name="soft_pink">#F8BBD0</color>
+    <color name="dark_brown">#5D4037</color>
+    <color name="light_pink">#FCE4EC</color>
+</resources>
