@@ -1,3 +1,3 @@
 package com.example.myapplication
 
-data class JokeModel()
+data class JokeModel(val joke: String)
