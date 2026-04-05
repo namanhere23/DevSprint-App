@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#592819"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="30dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎀 Chaos Playground 🎀"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#F6F3F4"
+            android:layout_gravity="center"
+            android:paddingBottom="16dp"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="30dp"/>
+
+        <!-- SPACE CARD -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="20dp"
+            app:cardBackgroundColor="@color/light_pink"
+            android:layout_marginBottom="10dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Space Title TextView -->
+                <TextView
+                    android:id="@+id/spaceTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="😴Tired! see your face in mirror and enjoy.😀"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/dark_brown"
+                    android:padding="16dp"/>
+
+                <!-- Space Image -->
+                <ImageView
+                    android:id="@+id/spaceImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="180dp"
+                    android:scaleType="centerCrop"
+                    android:padding="20dp"
+                    android:src="@drawable/img"/>
+
+                <!-- Space Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSpace"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=" 🪞Mirror"
+                    android:textSize="20dp"
+                    app:backgroundTint="#450B1F"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- JOKE CARD -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="20dp"
+            app:cardBackgroundColor="@color/light_pink"
+            android:layout_marginBottom="10dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/jokeText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="😂 Want something funny? Click and laugh!"
+                    android:textStyle="bold"
+                    android:textColor="@color/dark_brown"
+                    android:textSize="20dp"
+                    android:padding="16dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnJoke"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🤪 Let's Laugh"
+                    android:textSize="20dp"
+                    app:backgroundTint="#450B1F"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- POKEMON CARD -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="20dp"
+            app:cardBackgroundColor="@color/light_pink">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/pokemonText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="😉I have a new nickname for you.."
+                    android:textSize="20dp"
+                    android:textStyle="bold"
+                    android:textColor="@color/dark_brown"
+                    android:padding="16dp"/>
+
+
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPokemon"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🎁 Check it"
+                    android:textSize="20dp"
+                    app:backgroundTint="#450B1F"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>
